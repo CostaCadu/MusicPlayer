@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="168dp"
+    android:height="168dp"
+    android:viewportWidth="168"
+    android:viewportHeight="168">
+
+    <!-- Círculo branco -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M84,84m-37,0a37,37 0,1 1,74 0a37,37 0,1 1,-74 0" />
+
+    <!-- Triângulo Play -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M74,68 L74,100 L102,84 Z" />
+
+</vector>

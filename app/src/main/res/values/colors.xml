@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_blue">#00C2CB</color>
+    <color name="bg_cardview">#1b2223</color>
+    <color name="textColorTop">#b7a9ff</color>
+    <color name="bg_music">#8877f2</color>
+</resources>
